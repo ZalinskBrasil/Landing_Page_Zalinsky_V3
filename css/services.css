@@ -1,0 +1,79 @@
+/* Serviços */
+.landing-page .zk-grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.landing-page .zk-scard {
+  display: flex;
+  flex-direction: column;
+  padding: 44px 38px;
+  background: var(--k);
+  color: var(--t);
+  border-radius: var(--r);
+  border: 2px solid var(--k);
+  transition: transform .3s ease, box-shadow .3s ease;
+}
+
+.landing-page .zk-scard:hover {
+  transform: translateY(-8px);
+  box-shadow: 12px 12px 0 var(--g);
+}
+
+.landing-page .zk-scard__icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 68px;
+  height: 68px;
+  margin-bottom: 28px;
+  border-radius: var(--rs);
+  background: var(--g);
+}
+
+.landing-page .zk-scard__icon svg {
+  width: 32px;
+  height: 32px;
+  fill: none;
+  stroke: var(--k);
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.landing-page .zk-scard .zk-text {
+  color: var(--t2);
+}
+
+.landing-page .zk-list {
+  margin: 24px 0 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 10px;
+  font-size: 16px;
+  color: var(--t);
+}
+
+.landing-page .zk-list li::before {
+  content: "";
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  margin-right: 12px;
+  background: var(--g);
+  border-radius: 4px 1px 4px 1px;
+}
+
+.landing-page .zk-more {
+  margin-top: auto;
+  padding-top: 28px;
+  font-size: 17px;
+  font-weight: 900;
+  color: var(--g);
+}
+
+.landing-page .zk-more:hover {
+  color: var(--t);
+}
