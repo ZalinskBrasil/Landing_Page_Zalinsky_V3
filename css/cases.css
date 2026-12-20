@@ -1,0 +1,65 @@
+/* Na prática */
+.landing-page .zk-cases {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.landing-page .zk-case {
+  position: relative;
+  padding: 30px 24px;
+  background: rgba(8, 8, 8, .55);
+  border: 2px solid #2A3A21;
+  border-radius: var(--r);
+  transition: border-color .3s ease;
+}
+
+.landing-page .zk-case:hover {
+  border-color: var(--g);
+}
+
+.landing-page .zk-case__n {
+  display: block;
+  margin-bottom: 18px;
+  font-size: 40px;
+  font-weight: 900;
+  line-height: 1;
+  color: var(--g);
+}
+
+.landing-page .zk-flow {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+}
+
+.landing-page .zk-step-chip {
+  width: 100%;
+  padding: 12px 14px;
+  background: var(--k3);
+  border-radius: var(--rs);
+  font-size: 15px;
+  line-height: 1.35;
+  color: var(--t);
+}
+
+.landing-page .zk-step-chip:last-child {
+  background: var(--g);
+  color: var(--k);
+  font-weight: 900;
+}
+
+.landing-page .zk-arrow {
+  align-self: center;
+  font-style: normal;
+  font-weight: 900;
+  color: var(--g);
+}
+
+.landing-page .zk-note {
+  margin: 40px 0 0;
+  text-align: center;
+  font-size: 15px;
+  color: var(--t2);
+}
