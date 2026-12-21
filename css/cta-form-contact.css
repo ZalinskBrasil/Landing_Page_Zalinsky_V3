@@ -1,0 +1,225 @@
+/* Formulário, projetos, depoimentos, cookies */
+.landing-page .zk-cta {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 56px;
+  align-items: center;
+  text-align: left;
+  padding: 72px 64px;
+}
+
+.landing-page .zk-cta .zk-h2 {
+  max-width: none;
+  margin: 0 0 20px;
+}
+
+.landing-page .zk-cta .zk-lead {
+  max-width: none;
+  margin: 0 0 32px;
+}
+
+.landing-page .zk-cta__text,
+.landing-page .zk-formcard {
+  position: relative;
+}
+
+.landing-page .zk-cta__alt {
+  margin: 20px 0 0;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.landing-page .zk-formcard {
+  padding: 34px;
+  background: var(--k);
+  color: var(--t);
+  border-radius: var(--r);
+}
+
+.landing-page .zk-form {
+  display: grid;
+  gap: 16px;
+}
+
+.landing-page .zk-form label {
+  display: grid;
+  gap: 6px;
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--t);
+}
+
+.landing-page .zk-form input[type=text],
+.landing-page .zk-form select,
+.landing-page .zk-form textarea {
+  width: 100%;
+  padding: 13px 16px;
+  background: #101A0B;
+  color: var(--t);
+  border: 2px solid #2A3A21;
+  border-radius: var(--rs);
+  font-family: var(--font);
+  font-size: 16px;
+  line-height: 1.4;
+}
+
+.landing-page .zk-form textarea {
+  resize: vertical;
+  min-height: 90px;
+}
+
+.landing-page .zk-form input:focus,
+.landing-page .zk-form select:focus,
+.landing-page .zk-form textarea:focus {
+  outline: none;
+  border-color: var(--g);
+  box-shadow: 0 0 0 3px rgba(84, 255, 0, .25);
+}
+
+.landing-page .zk-form .zk-check {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  font-size: 14px;
+  font-weight: 400;
+  color: var(--t2);
+}
+
+.landing-page .zk-form .zk-check input {
+  flex: none;
+  width: 20px;
+  height: 20px;
+  margin-top: 2px;
+  accent-color: #54FF00;
+}
+
+.landing-page .zk-form .zk-check a {
+  color: var(--g);
+  text-decoration: underline;
+}
+
+.landing-page .zk-cta .zk-form .zk-btn {
+  width: 100%;
+  background: var(--g);
+  color: var(--k);
+}
+
+.landing-page .zk-cta .zk-form .zk-btn:hover {
+  background: #FFFFFF;
+}
+
+.landing-page .zk-proj {
+  overflow: hidden;
+  background: var(--k);
+  border: 2px solid #2A3A21;
+  border-radius: var(--r);
+  transition: border-color .3s ease, transform .3s ease;
+}
+
+.landing-page .zk-proj:hover {
+  border-color: var(--g);
+  transform: translateY(-6px);
+}
+
+.landing-page .zk-proj__img {
+  height: 210px;
+  background: #17280D center/cover no-repeat;
+}
+
+.landing-page .zk-proj__body {
+  padding: 28px;
+}
+
+.landing-page .zk-proj .zk-more {
+  display: inline-block;
+  padding-top: 16px;
+}
+
+.landing-page .zk-quote {
+  margin: 0;
+  padding: 36px 32px;
+  background: #FFFFFF;
+  border: 2px solid var(--k);
+  border-radius: var(--r);
+}
+
+.landing-page .zk-quote blockquote {
+  margin: 0 0 24px;
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 1.5;
+  color: var(--k);
+}
+
+.landing-page .zk-quote figcaption {
+  display: flex;
+  flex-direction: column;
+  font-size: 15px;
+  color: var(--tk);
+}
+
+.landing-page .zk-quote figcaption strong {
+  font-size: 17px;
+  color: var(--k);
+}
+
+.landing-page .zk-cookie {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 95;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 18px 32px;
+  background: var(--k2);
+  border-top: 2px solid var(--g);
+}
+
+.landing-page .zk-cookie[hidden] {
+  display: none;
+}
+
+.landing-page .zk-cookie p {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--t);
+}
+
+.landing-page .zk-cookie a {
+  color: var(--g);
+  text-decoration: underline;
+}
+
+.landing-page .zk-cookie__btns {
+  display: flex;
+  flex: none;
+  gap: 12px;
+}
+
+@media (max-width: 960px) {
+  .landing-page .zk-cta {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .landing-page .zk-cookie {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 14px;
+    padding: 16px 20px;
+  }
+
+  .landing-page .zk-cookie__btns .zk-btn {
+    flex: 1;
+  }
+}
+
+@media (max-width: 760px) {
+  .landing-page .zk-formcard {
+    padding: 26px 22px;
+  }
+}
