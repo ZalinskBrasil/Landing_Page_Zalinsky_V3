@@ -1,0 +1,54 @@
+/* Animações */
+@keyframes zk-fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes zk-float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+@keyframes zk-marquee {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.landing-page .zk-anim-in {
+  animation: zk-fade-up .8s cubic-bezier(.2, .7, .2, 1) both;
+}
+
+.landing-page .zk-d1 {
+  animation-delay: .1s;
+}
+
+.landing-page .zk-d2 {
+  animation-delay: .2s;
+}
+
+.landing-page .zk-d3 {
+  animation-delay: .3s;
+}
+
+.landing-page.is-js .zk-reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity .7s cubic-bezier(.2, .7, .2, 1), transform .7s cubic-bezier(.2, .7, .2, 1);
+}
+
+.landing-page.is-js .zk-reveal.is-visible {
+  opacity: 1;
+  transform: none;
+}
