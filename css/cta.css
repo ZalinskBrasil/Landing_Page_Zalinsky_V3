@@ -1,0 +1,54 @@
+.landing-page .zk-ctasec {
+  background: var(--k);
+  padding: 120px 0;
+}
+
+.landing-page .zk-cta {
+  position: relative;
+  overflow: hidden;
+  padding: 96px 64px;
+  background: var(--g);
+  color: var(--k);
+  border-radius: 44px 6px 44px 6px;
+  text-align: center;
+}
+
+.landing-page .zk-mark {
+  position: absolute;
+  right: -60px;
+  bottom: -80px;
+  width: 420px;
+  height: 420px;
+  opacity: .1;
+  pointer-events: none;
+}
+
+.landing-page .zk-cta .zk-eyebrow {
+  padding: 6px 14px;
+  background: var(--k);
+  border-radius: var(--rs);
+  color: var(--g);
+}
+
+.landing-page .zk-cta .zk-h2 {
+  position: relative;
+  max-width: 760px;
+  margin: 0 auto 20px;
+}
+
+.landing-page .zk-cta .zk-lead {
+  position: relative;
+  margin: 0 auto 40px;
+  color: var(--k);
+}
+
+.landing-page .zk-cta .zk-btn {
+  position: relative;
+  background: var(--k);
+  color: var(--t);
+}
+
+.landing-page .zk-cta .zk-btn:hover {
+  background: #FFFFFF;
+  color: var(--k);
+}
