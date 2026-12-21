@@ -1,0 +1,93 @@
+/* Faixa neon - Novo Serviço*/
+@property --zk-a {
+  syntax: "<angle>";
+  initial-value: 0deg;
+  inherits: false;
+}
+
+@keyframes zk-spin {
+  to {
+    --zk-a: 360deg;
+  }
+}
+
+@keyframes zk-ping {
+  0% {
+    box-shadow: 0 0 0 0 rgba(84, 255, 0, .7);
+  }
+  70%,
+  100% {
+    box-shadow: 0 0 0 12px rgba(84, 255, 0, 0);
+  }
+}
+
+.landing-page .zk-band {
+  padding: 72px 0;
+  background: var(--k);
+}
+
+.landing-page .zk-neon {
+  position: relative;
+  padding: 3px;
+  border-radius: var(--r);
+  background: conic-gradient(from var(--zk-a), #1F3A12 0 62%, var(--g) 88%, #FFFFFF 100%);
+  animation: zk-spin 4s linear infinite;
+  box-shadow: 0 0 60px -10px rgba(84, 255, 0, .35);
+}
+
+.landing-page .zk-neon__inner {
+  display: flex;
+  align-items: center;
+  gap: 36px;
+  padding: 44px 48px;
+  background: var(--k);
+  border-radius: 25px 2px 25px 2px;
+}
+
+.landing-page .zk-band__icon {
+  flex: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 84px;
+  height: 84px;
+  border-radius: var(--rs);
+  background: var(--g);
+}
+
+.landing-page .zk-band__icon svg {
+  width: 44px;
+  height: 44px;
+  fill: none;
+  stroke: var(--k);
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.landing-page .zk-band__text {
+  flex: 1;
+  min-width: 0;
+}
+
+.landing-page .zk-tag {
+  display: inline-block;
+  margin-bottom: 12px;
+  padding: 4px 12px;
+  border: 2px solid var(--g);
+  border-radius: var(--rs);
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--g);
+}
+
+.landing-page .zk-band .zk-h2 {
+  font-size: clamp(26px, 3vw, 38px);
+  margin-bottom: 10px;
+}
+
+.landing-page .zk-band .zk-text {
+  font-size: 16px;
+}
