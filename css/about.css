@@ -1,0 +1,29 @@
+/* Sobre */
+.landing-page .zk-about {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr);
+  gap: 64px;
+  align-items: center;
+}
+
+.landing-page .zk-about__cards {
+  display: grid;
+  gap: 16px;
+}
+
+.landing-page .zk-pr {
+  padding: 26px 28px;
+  background: var(--k2);
+  border: 2px solid #2A3A21;
+  border-left: 8px solid var(--g);
+  border-radius: var(--r);
+}
+
+.landing-page .zk-pr .zk-h3 {
+  margin-bottom: 6px;
+  font-size: 22px;
+}
+
+.landing-page .zk-pr .zk-text {
+  font-size: 16px;
+}
